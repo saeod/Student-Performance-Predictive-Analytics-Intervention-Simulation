@@ -80,4 +80,4 @@ R · tidyverse · ggplot2 · randomForest · base R `lm`, `t.test`, `cor.test`, 
 
 ## Author
 
-Saeed Alshahrani · Computer Science, King Khalid University
+Saeed Alshahrani 
